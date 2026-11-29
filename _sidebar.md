@@ -1,13 +1,11 @@
-- Getting Started
-  - [Overview](getting-started/README.md)
-  - [Why This Guide](getting-started/why-this-guide.md)
-  - [How to Use It](getting-started/how-to-use-it.md)
-- Core Ideas
-  - [Overview](core-ideas/README.md)
-  - [The First Idea](core-ideas/the-first-idea.md)
-  - [The Second Idea](core-ideas/the-second-idea.md)
-- Putting It into Practice
-  - [Overview](putting-it-into-practice/README.md)
-  - [An Example](putting-it-into-practice/an-example.md)
-  - [Further Reading](putting-it-into-practice/further-reading.md)
-- [Glossary](glossary.md)
+- [Course Welcome](course-welcome)
+- [Week 1 (Nov 30 – Dec 6)](module-01)
+- [Week 2 (Dec 7 – 13)](module-02)
+- [Week 3 (Dec 14 – 20)](module-03)
+- [Week 4 (Dec 21 – 27)](module-04)
+- [Week 5 (Dec 28 – Jan 3)](module-05)
+- [Week 6 (Jan 4 – 10)](module-06)
+- **LMS Links**
+  - [![Calendar Icon](https://api.iconify.design/fa6-solid/calendar.svg?height=16&color=%23808080)Calendar](https://lms.example.edu/calendar)
+  - [![Assignments Icon](https://api.iconify.design/fa6-solid/pencil.svg?height=16&color=%23808080)Assignments](https://lms.example.edu/assignments)
+  - [![Syllabus Icon](https://api.iconify.design/fa6-solid/list.svg?height=16&color=%23808080)Syllabus](https://lms.example.edu/syllabus)
