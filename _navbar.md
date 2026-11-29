@@ -1,3 +1,1 @@
-* [Schedule](schedule.md)
-* [Resources](resources.md)
-* [Contact](contact.md)
+* [About](about.md)
