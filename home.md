@@ -10,7 +10,7 @@ A Practical Guide for Educators
 
 Your Name
 
-<small>First Edition, 2027</small>
+<small>First Edition, 2026</small>
 
 [Start Reading](getting-started/README.md ":class=button :class=primary")
 
